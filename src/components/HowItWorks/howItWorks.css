@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+.how {
+  display: flex;
+  flex-direction: column;
+  /* margin: 0px 30px; */
+  padding: 50px;
+  transition: none;
+  transform: none;
+}
+.works {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.hIw {
+  width: 260px;
+  height: 310.92px;
+  padding: 32px;
+}
+.hT {
+  color: RGB(232, 133, 58);
+  font-weight: 400;
+}
+.hD {
+  color: RGB(23, 37, 31);
+  font-size: 20px;
+  font-weight: 400px;
+}
+.hP {
+  font-size: 14px;
+  line-height: 20px;
+  color: RGB(76, 90, 83);
+  font-weight: 400;
+}

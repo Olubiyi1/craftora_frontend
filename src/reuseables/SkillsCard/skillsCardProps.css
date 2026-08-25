@@ -1,0 +1,14 @@
+.skills-card {
+  width: 350px;
+  height: 277.92px;
+  padding: 32px;
+  background-color: #fff;
+  border-radius: 20px;
+ box-shadow: rgba(0, 0, 0, 0.02) 0px 1px 3px 0px, rgba(27, 31, 35, 0.15) 0px 0px 0px 1px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.skills-card:hover {
+  transform: translateY(-4px);
+  box-shadow: rgba(99, 99, 99, 0.25) 0px 6px 18px 0px;
+}

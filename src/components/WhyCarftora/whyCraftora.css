@@ -1,0 +1,66 @@
+
+
+.whyCraft {
+  display: flex;
+  align-items: center;
+  margin:0px 30px;
+  justify-content: space-between;
+}
+
+.whyImg {
+  width: 500px;
+  height: 450px;
+  border-radius: 20px;
+}
+
+.whyLeft {
+  display: flex;
+  align-items: center;
+}
+.allLeft {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 5px;
+  width: 50%;
+
+}
+.whyTop {
+    line-height: 30px;
+    padding: 0px;
+    margin: 0px;
+  .head{
+        color: rgb(27, 107, 76);
+        margin-bottom: -30px;
+        font-size: 16px;
+        
+    }
+     .title{
+        color: RGB(23, 37, 31);
+        font-size: 40px;
+        margin-bottom: 5px;
+        line-height: 40px;
+        font-weight: 400;
+        font-family: "Plus+Jakarta+Sans";
+    }
+    .desc{
+        font-family: "Inter";
+        font-size: 17.92px;
+        line-height: 25px;
+        color: RGB(76, 90, 83);
+    }
+}
+.text {
+  margin-left: 20px;
+}
+.whyTiltle {
+  margin-bottom: -10px;
+  color: RGB(23, 37, 31);
+  font-size: 16.8px;
+  font-weight: 400;
+}
+.whyPara{
+    font-size: 14px;
+    font-weight: 400;
+    color: RGB(76, 90, 83);
+}

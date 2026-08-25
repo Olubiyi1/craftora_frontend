@@ -1,0 +1,82 @@
+.mainHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 10px;
+  padding: 0px 30px;
+}
+
+.mainHeader p{
+  font-weight: bolder;
+  display: flex;
+  align-items: center;
+  gap: 3px;
+}
+
+.links {
+  width: 300px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 14px;
+  color: rgb(27, 107, 76);
+}
+a {
+  text-decoration: none;
+  color: black;
+}
+
+.links a {
+  text-decoration: none;
+  color: black;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+.links a:hover {
+  color: rgb(20, 86, 57);
+  text-decoration: underline;
+  text-decoration-color: rgb(20, 86, 57);
+  text-underline-offset: 5px;
+}
+
+.headerButtons{
+  display: flex;
+  justify-content: space-around;
+  align-items: center;  
+}
+
+.btnLeft {
+  background-color: white;
+  border: none;
+  font-size: 14px;
+  color: rgb(27, 107, 76);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btnLeft:hover {
+  color: rgb(20, 86, 57);
+  transform: translateY(-2px);
+}
+
+.btnRight {
+  font-size: 14px;
+  background-color: rgb(20, 86, 57);
+  border: none;
+  color: white;
+  border-radius: 15px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  border-radius: 30px;
+}
+
+.btnRight:hover {
+  background-color: rgb(15, 65, 43);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(20, 86, 57, 0.25);
+}
+
+.headerHr{
+  border-style: dotted;
+}
