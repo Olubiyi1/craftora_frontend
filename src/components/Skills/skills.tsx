@@ -62,7 +62,7 @@ function SkillsCard() {
           </SkillProps>
           <SkillProps>
             <div className="img"><Plug/></div>
-            <p className="skillsTitle">Electrical & Technical</p>
+            <p className="skillsTitle">Electrical Installation</p>
             <p className="skillDesc">
               Safe wiring, installations and practical 
               electrical troubleshooting.

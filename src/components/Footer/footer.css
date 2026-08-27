@@ -1,0 +1,63 @@
+@import url("https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap");
+
+.footer {
+  /* border: 2px solid; */
+  display: flex;
+  justify-content: space-between;
+  background-color: #17251f;
+  color: white;
+  font-family: "Inter";
+  padding: 50px;
+}
+.fT {
+  a {
+    display: flex;
+    /* border: 1px solid; */
+    align-items: center;
+  }
+}
+
+.fT .img{
+    width: 43px;
+    height: 43px;
+    margin-right: 10px;
+    background-color: #2D775A;
+}
+
+.fT p{
+    color: white;
+    font-size: 20.64px;
+    font-weight: bold;
+    
+}
+.ftp {
+  line-height: 22px;
+  font-size: 14px;
+}
+.icons {
+  /* background-color: red; */
+  display: flex;
+  justify-content: space-between;
+  width: 150px;
+}
+
+
+
+.f1 .fh {
+  /* margin-bottom: 40px; */
+  font-size: 16px;
+  font-weight: bold;
+}
+.fL{
+    font-size: 14px;
+}
+
+.sFt{
+    color: white;
+    margin-top: 50px;
+    font-size: 12px;
+}
+.hR{
+    width: 100%;
+}
