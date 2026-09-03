@@ -9,6 +9,9 @@
   transition: none;
   transform: none;
 }
+.descrpt{
+  color: black;
+}
 .works {
   display: flex;
   justify-content: space-between;

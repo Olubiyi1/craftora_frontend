@@ -12,6 +12,9 @@
   align-items: center;
   gap: 3px;
 }
+.headerLogo{
+  color: black;
+}
 
 .links {
   width: 300px;

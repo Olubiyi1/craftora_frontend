@@ -14,7 +14,7 @@ function Hero() {
             Build Your <span> Future. </span>
           </h1>
         </div>
-        <p className="heroPara">
+        <p className="heroParag">
           Craftora connects learners with experienced instructors <br />teaching practical vocational skills - so you can learn 
           <br />a trade, grow your confidence and open new doors.
         </p>

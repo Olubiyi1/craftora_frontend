@@ -1,12 +1,18 @@
 import Button from "../../reuseables/Buttons/buttonProps";
+import { useNavigate } from "react-router-dom";
 import "./header.css";
 import { Wrench } from "lucide-react";
+
+
+
+
 function Header() {
+  const navigate = useNavigate()
   return (
     <div className="header">
       <div className="mainHeader">
         <a href="/">
-          <p>
+          <p className="headerLogo">
             <Wrench />
             Craftora
           </p>
@@ -20,10 +26,10 @@ function Header() {
         </div>
 
         <div className="headerButtons">
-          <Button variant="primary" className="btnLeft">
+          <Button variant="primary" className="btnLeft" onClick={()=>{navigate("/auth/login")}}>
             Sign in
           </Button>
-          <Button variant="secondary" className="btnRight">
+          <Button variant="secondary" className="btnRight" onClick={()=>{navigate("auth/signup")}}>
             Get started
           </Button>
         </div>

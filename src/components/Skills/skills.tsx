@@ -19,7 +19,7 @@ function SkillsCard() {
         <div className="skillsCardsTop">
           <SkillProps>
             <div className="img"><Scissors/></div>
-            <p className="skillsTitle">Fashion & Tailoring</p>
+            <p className="skillsT">Fashion & Tailoring</p>
             <p className="skillDesc">
               Pattern making, sewing and garment 
               finishing for everyday and custom wear.
@@ -27,7 +27,7 @@ function SkillsCard() {
           </SkillProps>
           <SkillProps>
             <div className="img"><Footprints/></div>
-            <p className="skillsTitle">Shoemaking</p>
+            <p className="skillsT">Shoemaking</p>
             <p className="skillDesc">
               Craft, repair and finish footwear using 
               traditional and modern techniques..
@@ -35,7 +35,7 @@ function SkillsCard() {
           </SkillProps>
           <SkillProps>
             <div className="img"><Sparkles/></div>
-            <p className="skillsTitle">Hairdressing & Beauty</p>
+            <p className="skillsT">Hairdressing & Beauty</p>
             <p className="skillDesc">
               Braiding, styling, skincare and salon 
               fundamentals from working pros.
@@ -46,7 +46,7 @@ function SkillsCard() {
         <div className="skillsCardsBtm">
           <SkillProps>
             <div className="img"><Hammer/></div>
-            <p className="skillsTitle">Carpentry</p>
+            <p className="skillsT">Carpentry</p>
             <p className="skillDesc">
               Measuring, joinery and furniture basics with
               hands-on woodworking projects.
@@ -54,7 +54,7 @@ function SkillsCard() {
           </SkillProps>
           <SkillProps>
             <div className="img"><ChefHat/></div>
-            <p className="skillsTitle">Catering</p>
+            <p className="skillsT">Catering</p>
             <p className="skillDesc">
               Cooking, plating and small-scale food 
               business skills you can build on.
@@ -62,7 +62,7 @@ function SkillsCard() {
           </SkillProps>
           <SkillProps>
             <div className="img"><Plug/></div>
-            <p className="skillsTitle">Electrical Installation</p>
+            <p className="skillsT">Electrical Installation</p>
             <p className="skillDesc">
               Safe wiring, installations and practical 
               electrical troubleshooting.

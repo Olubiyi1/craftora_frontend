@@ -8,7 +8,7 @@ function HowItWorks() {
       <div className="skillsTop">
         <p className="head">HOW IT WORKS</p>
         <p className="title">A simple path from learning to doing</p>
-        <p className="desc">
+        <p className="descrpt">
          Four clear steps take you from curiosity to capability - no guesswork, just practical progress.
         </p>
       </div>
