@@ -27,12 +27,14 @@ function SignUp() {
 
   const navigate = useNavigate();
 
-  const handleSubmit = async (e: React.SubmitEvent<HTMLFormElement>) => {
+  const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
+
+    setError("");
+    setSuccess("");
 
     if (formData.password !== confirmPassword) {
       setError("Passwords do not match");
-      setSuccess("");
       return;
     }
 
@@ -43,9 +45,6 @@ function SignUp() {
       );
 
       setSuccess(response.data.message);
-      setError("");
-
-      console.log(response.data);
 
       setFormData({
         firstName: "",
@@ -59,16 +58,20 @@ function SignUp() {
       setTimeout(() => {
         navigate("/auth/login");
       }, 2000);
-
     } catch (error) {
       if (axios.isAxiosError(error)) {
-        setError(error.response?.data?.message || "Registration failed");
-        setSuccess("");
+        const status = error.response?.status;
+        const message = error.response?.data?.message;
 
-        console.log(error.response?.data);
-        console.log(error.response?.status);
+        if (status === 503) {
+          setError(
+            "Email verification service is temporarily unavailable. Please try again."
+          );
+        } else {
+          setError(message || "Registration failed");
+        }
       } else {
-        console.log(error);
+        setError("Something went wrong. Please try again.");
       }
     }
   };
@@ -76,7 +79,7 @@ function SignUp() {
   return (
     <div className="signUp">
       <div className="leftSignUp">
-        <Link to={"/"}>
+        <Link to="/">
           <div className="logo">
             <div className="img">
               <Wrench />
@@ -118,12 +121,12 @@ function SignUp() {
             name="fName"
             id="fName"
             value={formData.firstName}
-            onChange={(e) => {
+            onChange={(e) =>
               setFormData({
                 ...formData,
                 firstName: e.target.value,
-              });
-            }}
+              })
+            }
           />
 
           <label htmlFor="lName">Last name</label>
@@ -132,12 +135,12 @@ function SignUp() {
             name="lName"
             id="lName"
             value={formData.lastName}
-            onChange={(e) => {
+            onChange={(e) =>
               setFormData({
                 ...formData,
                 lastName: e.target.value,
-              });
-            }}
+              })
+            }
           />
 
           <label htmlFor="email">Email</label>
@@ -146,12 +149,12 @@ function SignUp() {
             name="email"
             id="email"
             value={formData.email}
-            onChange={(e) => {
+            onChange={(e) =>
               setFormData({
                 ...formData,
                 email: e.target.value,
-              });
-            }}
+              })
+            }
           />
 
           <label htmlFor="password">Password</label>
@@ -160,12 +163,12 @@ function SignUp() {
             name="password"
             id="password"
             value={formData.password}
-            onChange={(e) => {
+            onChange={(e) =>
               setFormData({
                 ...formData,
                 password: e.target.value,
-              });
-            }}
+              })
+            }
           />
 
           <label htmlFor="confirmPassword">Confirm Password</label>
@@ -174,9 +177,7 @@ function SignUp() {
             name="confirmPassword"
             id="confirmPassword"
             value={confirmPassword}
-            onChange={(e) => {
-              setConfirmPassword(e.target.value);
-            }}
+            onChange={(e) => setConfirmPassword(e.target.value)}
           />
 
           <Button type="submit" className="signUpBtn" variant="primary">
@@ -189,7 +190,7 @@ function SignUp() {
 
           <p className="ff">
             Already have an account?{" "}
-            <Link to={"/auth/login"}>Sign in</Link>
+            <Link to="/auth/login">Sign in</Link>
           </p>
         </form>
       </div>
